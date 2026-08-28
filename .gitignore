@@ -1,3 +1,19 @@
+# Dependencies
+node_modules/
 
-node_modules
+# Environment
 .env
+server/.env
+
+# Build output
+dist/
+server/dist/
+
+# Logs
+logs/
+server/logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
